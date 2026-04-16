@@ -1,0 +1,2 @@
+TOKEN = "8265192837:AAFjO4TNxGDArDiD1_cF4Y0W3W8UDKdm4XM"
+print("Bot is running")
